@@ -1,0 +1,13 @@
+.gradle/
+build/
+
+dotnet/**/bin/
+dotnet/**/obj/
+dotnet-v2/**/bin/
+dotnet-v2/**/obj/
+
+*.user
+*.suo
+*.userosscache
+*.sln.docstates
+.vs/
