@@ -1,23 +1,25 @@
 # BrickBox Launcher v2 Project
 
-Portfolio snapshot of a Windows launcher project built around a .NET/WPF application, a web-based GUI builder, and server-side publishing utilities.
+Windows 전용 런처 프로젝트의 포트폴리오용 공개 스냅샷입니다.
 
-This public repository is a sanitized project snapshot. Operational endpoints, private deployment details, personal identifiers, and production service names have been removed or replaced with placeholders.
+이 저장소는 `.NET/WPF` 기반 런처, 웹 기반 GUI Builder, 서버 파일 관리 도구의 구조와 작업 과정을 보여주기 위한 용도입니다. 실제 운영 주소, 배포 정보, 개인 식별 정보, 서비스 식별자는 제거하거나 placeholder로 대체했습니다.
 
-Several runtime functions are intentionally redacted with `***** REDACTED FOR PUBLIC PORTFOLIO *****`. This repository is not intended to be built, deployed, or used as a working launcher.
+일부 런타임 함수는 `***** REDACTED FOR PUBLIC PORTFOLIO *****`로 의도적으로 가려져 있습니다. 이 저장소는 빌드, 배포, 실제 런처 사용을 목적으로 제공되지 않습니다.
 
-## Contents
+## 구성
 
-- `dotnet-v2/` - .NET/WPF launcher workspace and core launcher modules.
-- `Gui_builder/` - web GUI builder prototype for launcher screen definitions.
-- `admin-tool/` - server configuration and file-index management utility scripts.
-- `info.md`, `info2.md`, `plan.md` - design notes and migration planning documents.
-- `image/` - project screenshots and visual references.
+- `dotnet-v2/` - .NET/WPF 런처 작업 공간과 핵심 모듈
+- `Gui_builder/` - 런처 화면 정의를 위한 웹 GUI Builder 프로토타입
+- `admin-tool/` - 서버 설정과 파일 인덱스 관리를 위한 도구 스크립트
+- `info.md`, `info2.md`, `plan.md` - 설계 메모와 마이그레이션 계획 문서
+- `image/` - 프로젝트 화면과 시각 자료
 
-## License
+## 라이선스
 
-This project is source-available for portfolio review only. Copying, modification, redistribution, derivative works, deployment, and commercial use are prohibited without prior written permission. See `LICENSE`.
+이 프로젝트는 포트폴리오 검토를 위한 소스 열람 전용입니다.
 
-## Sanitization Notice
+복사, 수정, 재배포, 2차 저작물 작성, 배포, 호스팅, 상업적 사용은 사전 서면 허가 없이 금지됩니다. 자세한 내용은 `LICENSE`를 확인하세요.
 
-Public service URLs, CDN endpoints, application identifiers, and personal contact details in this repository are placeholders. The repository should be read as an architecture and implementation sample, not as a deployable production configuration.
+## 공개용 정리 안내
+
+이 저장소의 URL, CDN endpoint, 애플리케이션 식별자, 연락처 정보는 실제 운영값이 아닙니다. 이 저장소는 아키텍처와 구현 방식의 참고용 스냅샷이며, 바로 실행 가능한 운영 프로젝트가 아닙니다.
