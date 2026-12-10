@@ -6,6 +6,8 @@ Windows 전용 런처 프로젝트의 포트폴리오용 공개 스냅샷입니�
 
 일부 런타임 함수는 `***** REDACTED FOR PUBLIC PORTFOLIO *****`로 의도적으로 가려져 있습니다. 이 저장소는 빌드, 배포, 실제 런처 사용을 목적으로 제공되지 않습니다.
 
+이 저장소에 공개된 **소스코드**는 BrickBox Launcher 개발 초기 단계의 스냅샷입니다. 이후 런처 구조가 크게 바뀌었으며, 현행 소스코드는 비공개로 유지할 예정입니다. 최신 배포 버전과 변경 내역은 [릴리즈](https://github.com/Meeor/BrickBox-Launcher-v2-project/releases/latest)에서 확인할 수 있습니다.
+
 ## 구성
 
 - `dotnet-v2/` - .NET/WPF 런처 작업 공간과 핵심 모듈
